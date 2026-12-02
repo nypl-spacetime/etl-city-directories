@@ -5,7 +5,7 @@
   "main": "city-directories.js",
   "devDependencies": {
     "spacetime-generate-etl-readme": "nypl-spacetime/generate-etl-readme",
-    "standard": "^6.0.8"
+    "standard": "^17.1.2"
   },
   "repository": {
     "type": "git",
